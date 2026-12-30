@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Our Story &amp; Founder — KLYRAA</title>
+<meta name="description" content="Discover KLYRAA’s story, the values behind our collections, and founder Sabina Adhikari’s vision for accessible women’s fashion."><link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="about.css">
+</head><body><header class="head"><a class="logo" href="index.html"><img src="/assets/klyraa-logo.png?v=6" alt="Klyraa Fashion Brand"></a><nav><a href="shop.html">Shop</a><a href="collections.html">Collections</a><a href="style-guide.html">Style guide</a><a class="active" href="about.html">About</a><a href="contact.html">Contact</a></nav><span class="bag">Bag (0)</span></header>
+<main class="about-story">
+  <section class="opening">
+    <img src="assets/Warm%20Beige%20Architectural%20Elegance.webp" alt="Model wearing an ivory outfit with a brown blazer draped over her shoulder against warm beige architecture" fetchpriority="high">
+    <div class="opening-copy">
+      <p class="label">THE STORY OF KLYRAA</p>
+      <h1>More than what <em>you wear.</em></h1>
+      <p>Fashion with purpose. Confidence without compromise.</p>
+    </div>
+  </section>
+
+  <section class="story-intro">
+    <p class="label">OUR STORY</p>
+    <h2>Style with substance.</h2>
+    <p>KLYRAA was founded with a simple belief: premium fashion should be accessible. We bring together thoughtfully curated designs, quality, and modern elegance to make everyday dressing feel extraordinary.</p>
+    <p>Our collections are designed to celebrate individuality and confidence, offering women pieces that complement their personal style without compromising on affordability.</p>
+  </section>
+
+  <section class="mission spread">
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" alt="Woman wearing a belted blue coat and grey scarf in a cathedral square">
+    <div>
+      <p class="label">OUR MISSION</p>
+      <h2>Luxury in the everyday.</h2>
+      <p>Our mission is to bring quality, speed, and style together through premium fashion at accessible prices. We believe every woman deserves to feel confident, elegant, and comfortable in what she wears.</p>
+      <p>At KLYRAA, we aim to make thoughtfully curated fashion a meaningful part of everyday life.</p>
+    </div>
+  </section>
+
+  <section class="beliefs">
+    <h2>What we believe in.</h2>
+    <p>The principles behind every KLYRAA collection.</p>
+    <dl>
+      <div><dt>UNCOMPROMISING QUALITY</dt><dd>Pieces worth wearing, again and again.</dd></div>
+      <div><dt>ACCESSIBLE LUXURY</dt><dd>Premium style at thoughtful prices.</dd></div>
+      <div><dt>TIMELESS ELEGANCE</dt><dd>Style that goes beyond trends.</dd></div>
+      <div><dt>EFFORTLESS EXPERIENCE</dt><dd>Shopping designed around you.</dd></div>
+    </dl>
+  </section>
+
+  <section class="founder spread">
+    <div>
+      <p class="label">MEET THE FOUNDER</p>
+      <h2>A vision built on confidence.</h2>
+      <p>I created KLYRAA with the vision of making premium fashion more accessible to every woman. I believe fashion is more than appearance; it is a reflection of individuality, confidence, and self-expression.</p>
+      <p>Through KLYRAA, my goal is to bring together quality, elegance, and affordability, helping women discover a style that truly feels like their own.</p>
+      <p class="signature">SABINA ADHIKARI</p>
+      <p class="designation">FOUNDER, KLYRAA</p>
+    </div>
+    <img src="assets/Warm%20Casual%20Portrait%20with%20Drapery%20and%20Greenery.webp" alt="Sabina Adhikari, Founder of KLYRAA">
+  </section>
+
+  <section class="closing">
+    <h2>Discover the confidence you wear.</h2>
+    <p>Your style. Your story. Your KLYRAA.</p>
+    <a href="collections.html">EXPLORE THE COLLECTION <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+<footer><div><p class="footer-brand">Klyraa</p><div class="footer-links"><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div><p>© 2026 Klyraa</p></div></footer></body></html>

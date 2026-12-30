@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="KLYRAA — Modern women's fashion." />
+    <title>KLYRAA — Modern Women's Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/enhancements.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;display=swap">
+    <style>
+      .hero-copy > h1 { font-family: "Cormorant Garamond", Georgia, serif; }
+      .hero-copy .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: stretch;
+      }
+      .hero-actions .hero-shop {
+        min-height: 57px;
+        background: #6D28D9;
+        color: #FFFFFF;
+        font-family: Inter, sans-serif;
+        font-weight: 700;
+      }
+      .hero-actions .hero-shop:hover { background: #655a82; }
+      .home-connect {
+        margin: 0 7.8vw;
+        padding: clamp(36px, 5vw, 64px) 0;
+      }
+      .home-connect h2 { font-size: clamp(36px, 4vw, 52px); }
+      .home-connect .contacts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 780px;
+        gap: 24px;
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        margin-top: 24px;
+      }
+      .home-connect .eyebrow { margin-bottom: 8px; }
+      .home-connect a { color: var(--ink); text-underline-offset: 4px; overflow-wrap: anywhere; }
+      .home-connect a:hover, .home-connect a:focus-visible { color: #655a82; }
+      @media (max-width: 600px) {
+        .home-connect .contacts { grid-template-columns: 1fr; }
+      }
+      .editorial-copy .signature { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; }
+      .editorial-copy .signature small { font-size: 14px; }
+      @media (max-width: 760px) {
+        .editorial-copy .signature small { font-size: 12px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER NPR 5,000 <span>•</span> NEW SEASON, NOW IN</div>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <button class="menu-btn" aria-label="Open menu" id="menuBtn"><i></i><i></i></button>
+        <a class="brand-logo" href="#home" aria-label="Klyraa home"><img src="/assets/klyraa-logo.png?v=7" alt="Klyraa — Modern Women's Fashion"></a>
+        <div class="links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="style-guide.html">Style guide</a><a href="collections.html">Collections</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+        <div class="nav-tools"><button id="searchBtn" aria-label="Search">⌕</button><button id="wishBtn" aria-label="Wishlist">♡<b>2</b></button><button aria-label="Account">◯</button><button id="cartBtn" aria-label="Shopping bag">Bag <b>0</b></button></div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-image"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">The new collection · 2026</p>
+          <h1>Bringing Quality,<br>Speed &amp; <em>Style together.</em></h1>
+          <p class="hero-text">Discover your style with premium collection. Designed in Kathmandu, made for everywhere.</p>
+          <div class="hero-actions">
+            <a class="button hero-shop" href="shop.html">SHOP NOW</a>
+            <a class="button light" href="#shop">Discover the collection <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero-note"><span></span> Explore the world of Klyraa</div>
+      </section>
+
+      <section class="intro section-pad"><p class="eyebrow">Klyraa essentials</p><h2>Pieces that feel <em>like you.</em></h2><p>Thoughtfully cut, softly structured, endlessly wearable. Our wardrobe is a quiet celebration of modern femininity.</p></section>
+
+      <section class="categories section-pad" id="collections">
+        <div class="section-heading"><div><p class="eyebrow">Curated for now</p><h2>Shop by <em>mood.</em></h2></div><a href="#shop" class="text-link">View all pieces <span>→</span></a></div>
+        <div class="category-grid">
+          <a href="#shop" class="category tall"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85" alt="Woman wearing tailored neutral outfit"><span>Tailoring <i>→</i></span></a>
+          <a href="#shop" class="category"><img src="https://images.unsplash.com/photo-1496217590455-aa63a8350eea?auto=format&fit=crop&w=800&q=85" alt="Woman in a flowing dress"><span>New dresses <i>→</i></span></a>
+          <a href="#shop" class="category"><img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=85" alt="Woman in relaxed black outfit"><span>Off-duty <i>→</i></span></a>
+        </div>
+      </section>
+
+      <section class="products section-pad" id="shop">
+        <div class="section-heading"><div><p class="eyebrow">Just arrived</p><h2>New <em>notes.</em></h2></div><div class="arrows"><button id="prev" aria-label="Previous products">←</button><button id="next" aria-label="Next products">→</button></div></div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="editorial">
+        <div class="editorial-photo"></div><div class="editorial-copy"><p class="eyebrow">Designed with intention</p><h2>Quietly <em>bold.</em></h2><p>Clothes that bring presence to the everyday. An ease of form, an instinct for detail, a confidence that needs no introduction.</p><a href="#story" class="button dark">Our design philosophy <span>→</span></a><p class="signature">Sabina Adhikari<br><small>Founder, KLYRAA</small></p></div>
+      </section>
+
+      <section class="lookbook section-pad"><div class="section-heading"><div><p class="eyebrow">The Klyraa journal</p><h2>In <em>motion.</em></h2></div><a href="#" class="text-link">View lookbook <span>→</span></a></div><div class="look-grid"><div class="look-img one"></div><div class="look-text">A study in soft structure<br><span>Spring / Summer 2026</span></div><div class="look-img two"></div></div></section>
+
+      <section class="promise section-pad"><div><span class="promise-no">01</span><h3>Considered<br>materials</h3><p>Chosen for how they feel, wear, and endure.</p></div><div><span class="promise-no">02</span><h3>Made to<br>be lived in</h3><p>For the plans you make and the moments between.</p></div><div><span class="promise-no">03</span><h3>Made for<br>your now</h3><p>A modern wardrobe that moves with you.</p></div></section>
+
+      <section class="home-connect" aria-labelledby="connect-title">
+        <h2 id="connect-title">Let's connect.</h2>
+        <div class="contacts">
+          <div>
+            <p class="eyebrow">CUSTOMER ENQUIRIES</p>
+            <a href="mailto:enquiry.klyraa@gmail.com">enquiry.klyraa@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+          <div>
+            <p class="eyebrow">BUSINESS COLLABORATION</p>
+            <a href="mailto:hello.klyraa@gmail.com">hello.klyraa@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter"><div><p class="eyebrow">A note from Klyraa</p><h2>Come closer.</h2><p>Stories, styling, and first access to what’s next.</p></div><form id="newsletterForm" method="POST" action="https://formsubmit.co/leads.sabinain@gmail.com"><input type="hidden" name="_subject" value="KLYRAA newsletter signup"><label class="sr-only" for="email">Email address</label><input name="email" id="email" type="email" placeholder="Your email address" required><button class="button dark" type="submit">Join us <span>→</span></button></form><p class="form-message" id="formMessage" aria-live="polite"></p></section>
+    </main>
+
+    <footer id="story"><div class="footer-top footer-columns"><div><p class="footer-brand">Klyraa</p><p>Modern women's fashion<br>for a life well styled.</p></div><div><h3>Company</h3><a href="#">Terms</a><a href="#">Privacy policy</a><a href="#">Customer reviews</a></div><div><h3>Support</h3><a href="#">FAQ</a><a href="#">Shipping</a><a href="#">Returns</a></div><div><h3>Follow</h3><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Facebook</a><a href="#">Pinterest</a></div></div><div class="footer-bottom"><p>© 2026 Klyraa, Kathmandu</p><a href="mailto:hello.klyraa@gmail.com">hello.klyraa@gmail.com</a><p>Made with intention</p></div></footer>
+
+    <aside class="drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><h3>Your bag <span id="cartCount">(0)</span></h3><button class="close" aria-label="Close">×</button></div><div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for something beautiful.</p></div><div class="cart-total"><p><span>Subtotal</span><strong id="subtotal">NPR 0</strong></p><button class="button dark full">Checkout <span>→</span></button></div></aside><div class="scrim" id="scrim"></div>
+    <div class="toast" id="toast">Added to your bag</div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

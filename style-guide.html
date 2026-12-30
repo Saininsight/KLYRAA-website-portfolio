@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Style Guide — Klyraa</title><link rel="stylesheet" href="pages.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+.edition{--purple:#6D28D9;--rule:1px solid #11111126;background:#FAF9F6;color:#111;font:400 15px/1.7 Inter,sans-serif}
+.edition section{padding:clamp(52px,6vw,104px) 7vw}
+.edition :is(h1,h2,h3){font:500 clamp(40px,4vw,68px)/1.02 'Cormorant Garamond',serif;letter-spacing:-.035em;margin:0}
+.edition h1{font-size:clamp(52px,6vw,104px)}
+.edition h3{font-size:clamp(29px,2.35vw,42px)}
+.edition p{margin:13px 0 0;color:#555}
+.edition small{display:block;color:var(--purple);font:500 11px/1.5 Inter,sans-serif;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.edition .wash{background:#C4B5FD26}
+.edition .center{text-align:center}
+.edition :is(a,button){cursor:pointer;color:inherit;background:none;border:0;padding:0;text-decoration:none;font:600 12px Inter,sans-serif;letter-spacing:.07em;transition:.25s}
+.edition :is(a,button):hover{color:var(--purple)}
+.edition .cta{display:inline-block;margin-top:28px;padding:18px 30px;background:var(--purple);color:white}
+.edition .cta:hover{background:#111;color:white}
+.edition :focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.edition .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7vw;align-items:center}
+.edition img{width:100%;display:block;object-fit:cover;aspect-ratio:3/4;object-position:50% 24%;transition:transform .55s}
+.edition .cover{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0}
+.edition .cover div{padding:50px 4vw 50px 7vw}
+.edition .cover img{height:clamp(480px,43vw,710px);object-position:center 14%}
+.edition .cover i{display:block}
+.edition .tabs{display:flex;gap:3vw;justify-content:safe center;overflow:auto;border-bottom:var(--rule);margin:30px 0 38px}
+.edition .tabs button{padding:16px 4px;white-space:nowrap;border-bottom:2px solid transparent;font-size:14px;font-weight:500;letter-spacing:0;outline-offset:-3px}
+.edition [aria-pressed=true]{color:var(--purple);border-color:currentColor!important}
+.edition .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:52px 2vw}
+.edition article div{overflow:hidden}
+.edition article:hover img{transform:scale(1.035)}
+.edition article small,.edition dialog small{margin:24px 0 10px}
+.edition article button{margin-top:20px;border-bottom:1px solid;padding-bottom:6px}
+.edition .ways,.edition .notes .grid{margin-top:38px}
+.edition .notes,.edition .notes article{border-top:var(--rule)}
+.edition section.duo img{aspect-ratio:5/6}
+.edition dialog{width:min(960px,94vw);background:#FAF9F6;color:inherit;border:none;padding:48px 4vw}
+.edition dialog::backdrop{background:#1119}
+.edition dialog form button{position:absolute;right:16px;top:8px;font-size:26px}
+.edition dialog .duo{gap:4vw}
+.edition #photo img{object-fit:contain;aspect-ratio:auto}
+.edition #pieces a{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:var(--rule);line-height:2}
+.edition #pieces img{width:76px}
+@media(max-width:1050px){.edition .gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:750px){.edition .cover,.edition .grid{grid-template-columns:100%}.edition .cover img{height:80vw}.edition .cover div{padding:42px 7vw}.edition .tabs{gap:22px}.edition #photo img{max-height:34vh}}
+@media(max-width:750px){.edition .duo{grid-template-columns:100%;gap:40px}}
+@media(prefers-reduced-motion:reduce){.edition *{transition:none!important}}
+</style></head><body><header class="head"><a class="logo" href="index.html"><img src="/assets/klyraa-logo.png?v=6" alt="Klyraa Fashion Brand"></a><nav><a href="shop.html">Shop</a><a href="collections.html">Collections</a><a class="active" href="style-guide.html">Style guide</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><span class="bag">Bag (0)</span></header>
+<main class="edition">
+<section class="cover">
+<div><small>The Klyraa Style Guide</small><h1>The art of <i>effortless dressing.</i></h1>
+<p>Thoughtfully styled. Confidently worn.</p><a class="cta" href="#looks">EXPLORE THE LOOKS →</a></div>
+<img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?auto=format&fit=crop&w=1100&q=85" alt="Ivory separates against a graphic wall"></section>
+<section id="looks">
+<div class="center"><small>Style for every moment</small><h2>Find your kind of style.</h2>
+<p>From everyday essentials to statement pieces, discover combinations that feel like you.</p></div>
+<div class="tabs" role="group" aria-label="Filter looks"><button aria-pressed="true">All Looks</button><button aria-pressed="false">Everyday</button><button aria-pressed="false">Workwear</button><button aria-pressed="false">Occasion</button><button aria-pressed="false">Weekend</button><button aria-pressed="false">Vacation</button><button aria-pressed="false">Seasonal</button></div>
+<div class="grid gallery" aria-live="polite">
+<article data-items="Ivy Fine Knit|Mira Linen Blazer">
+<div><img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?auto=format&fit=crop&w=1100&q=85" alt="Everyday styling inspiration"></div><small>Look 01 / Everyday</small>
+<h3>Everyday elegance.</h3><p>Soft neutrals. Relaxed silhouettes. Effortless confidence.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+<article data-items="Mira Linen Blazer|Elara Wrap Skirt">
+<div><img src="assets/Warm%20Beige%20Architectural%20Elegance.webp" alt="Workwear styling inspiration"></div><small>Look 02 / Workwear</small>
+<h3>The modern professional.</h3><p>Refined tailoring for a confident presence.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+<article data-items="Luna Column Dress|Mira Linen Blazer">
+<div><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=85" alt="Occasion styling inspiration"></div><small>Look 03 / Occasion</small>
+<h3>After hours.</h3><p>Understated glamour for memorable moments.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+<article data-items="Ivy Fine Knit|Elara Wrap Skirt">
+<div><img src="https://images.unsplash.com/photo-1496217590455-aa63a8350eea?auto=format&fit=crop&w=1100&q=85" alt="Weekend styling inspiration"></div><small>Look 04 / Weekend</small>
+<h3>Beautifully undone.</h3><p>Relaxed essentials for days at your own pace.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+<article data-items="Luna Column Dress">
+<div><img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=1100&q=85" alt="Vacation styling inspiration"></div><small>Look 05 / Vacation</small>
+<h3>Somewhere in the sun.</h3><p>Light textures and effortless silhouettes for moments away.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+<article data-items="Mira Linen Blazer|Ivy Fine Knit">
+<div><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85" alt="Seasonal styling inspiration"></div><small>Look 06 / Seasonal</small>
+<h3>The beauty of layers.</h3><p>Thoughtfully layered pieces for changing seasons.</p><button aria-haspopup="dialog">SHOP THE LOOK →</button></article>
+</div></section>
+<dialog aria-labelledby="look-title"><form method="dialog"><button aria-label="Close">×</button></form>
+<div class="duo"><div id="photo"></div><div><h2 id="look-title"></h2><p id="description"></p><small>Suggested pieces from the shop</small><div id="pieces" aria-live="polite"></div></div></div></dialog>
+<section class="wash"><small>The styling edit</small><h2>One piece. Three ways.</h2><p>Make more of the pieces you love.</p>
+<div class="grid ways">
+<article><img src="assets/Warm%20Beige%20Architectural%20Elegance.webp" alt="For work inspiration"><small>For work</small><p>Wear the Mira Linen Blazer over a fine knit with tonal trousers.</p></article>
+<article><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85" alt="For weekends inspiration"><small>For weekends</small><p>Push up the blazer sleeves and let a bright tee peek through.</p></article>
+<article><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=85" alt="For evenings inspiration"><small>For evenings</small><p>Drape the blazer over a column dress and finish with a slim heel.</p></article>
+</div></section>
+<section class="duo"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85" alt="Blue outerwear in Milan"><div><small>The seasonal edit</small><h2>A season of soft layers.</h2>
+<p>Discover the beauty of warm textures, timeless neutrals, and thoughtfully layered pieces.</p>
+<a class="cta" href="collections.html#:~:text=Summer%20Ease">EXPLORE THE EDIT →</a></div></section>
+<section class="notes"><small>The Klyraa style notes</small><h2>Little details. Lasting impressions.</h2>
+<div class="grid">
+<article><small>01</small><h3>Build around the essentials.</h3><p>Start with versatile wardrobe staples that can be styled in multiple ways.</p></article>
+<article><small>02</small><h3>Find balance in your silhouette.</h3><p>Pair relaxed pieces with structured elements for an effortlessly refined look.</p></article>
+<article><small>03</small><h3>Make it personal.</h3><p>Choose colors, textures, and details that reflect your individuality.</p></article>
+</div></section>
+<section class="wash center"><h2>Make it your own.</h2><p>Find the pieces that bring your personal style to life.</p><a class="cta" href="shop.html">SHOP THE COLLECTION →</a></section>
+</main>
+<script>
+const guide = document.querySelector('.edition')
+const modal = guide.querySelector('dialog')
+const pieces = guide.querySelector('#pieces')
+guide.querySelector('.cover a').onclick = event => {
+  event.preventDefault()
+  guide.querySelector('#looks').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
+const filters = [...guide.querySelectorAll('.tabs button')]
+filters.forEach((button,index) => button.onclick = () => {
+  filters.forEach(item => item.setAttribute('aria-pressed',item===button))
+  guide.querySelectorAll('.gallery article').forEach((look,i) => look.hidden = index!==0 && i!==index-1)
+})
+let catalog
+guide.querySelectorAll('.gallery button').forEach(button => button.onclick = async () => {
+  const look = button.closest('article')
+  modal.querySelector('#photo').replaceChildren(look.querySelector('img').cloneNode())
+  modal.querySelector('h2').textContent = look.querySelector('h3').textContent
+  modal.querySelector('p').textContent = look.querySelector('p').textContent
+  pieces.textContent = 'Loading pieces…'
+  modal.showModal()
+  modal.scrollTop = 0
+  try {
+    catalog ??= fetch('shop.html').then(r=>r.text()).then(html=>new DOMParser().parseFromString(html,'text/html').querySelectorAll('.product'))
+    const products = await catalog
+    const links = look.dataset.items.split('|').map(name => {
+      const product = [...products].find(item=>item.querySelector('img').alt===name)
+      const link = document.createElement('a')
+      link.href = 'shop.html#:~:text='+encodeURIComponent(name)
+      link.append(product.querySelector('img').cloneNode(),document.createTextNode(product.querySelector('h3').textContent+' · '+product.querySelector('p').textContent+' · VIEW PRODUCT →'))
+      return link
+    })
+    pieces.replaceChildren(...links)
+  } catch {
+    catalog = null
+    pieces.innerHTML = 'Pieces unavailable. <a href="shop.html">Visit the shop →</a>'
+  }
+})
+</script>
+<footer><div><p class="footer-brand">Klyraa</p><div class="footer-links"><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div><p>© 2026 Klyraa</p></div></footer></body></html>
