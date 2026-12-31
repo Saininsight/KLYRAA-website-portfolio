@@ -2,6 +2,9 @@
   "name": "klyraa-fashion-storefront",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "vite --host 0.0.0.0", "build": "vite build" },
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build && node scripts/verify-build.cjs"
+  },
   "devDependencies": { "vite": "latest" }
 }
