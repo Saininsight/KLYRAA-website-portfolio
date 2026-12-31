@@ -15,5 +15,33 @@ function openDrawer(){drawer.classList.add('open');scrim.classList.add('show')}f
 grid.addEventListener('click',e=>{const add=e.target.closest('[data-index]');if(add){cart.push(products[add.dataset.index]);renderCart();openDrawer();toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1700)}});
 document.querySelector('#cartItems').addEventListener('click',e=>{if(e.target.dataset.remove!==undefined){cart.splice(e.target.dataset.remove,1);renderCart()}});
 document.querySelector('#cartBtn').addEventListener('click',openDrawer);document.querySelector('.close').addEventListener('click',closeDrawer);scrim.addEventListener('click',closeDrawer);document.querySelector('#next').addEventListener('click',()=>{viewStart=(viewStart+1)%products.length;renderProducts()});document.querySelector('#prev').addEventListener('click',()=>{viewStart=(viewStart-1+products.length)%products.length;renderProducts()});
-document.querySelector('#searchBtn').addEventListener('click',()=>{document.querySelector('#shop').scrollIntoView({behavior:'smooth'})});document.querySelector('#menuBtn').addEventListener('click',()=>{document.querySelector('#collections').scrollIntoView({behavior:'smooth'})});
+document.querySelector('#searchBtn').addEventListener('click',()=>{document.querySelector('#shop').scrollIntoView({behavior:'smooth'})});
 renderProducts();renderCart();
+
+const newsletter = document.querySelector('#newsletterForm');
+const newsletterButton = newsletter.querySelector('button');
+const newsletterStatus = document.querySelector('#formMessage');
+newsletter.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (newsletterButton.disabled || !newsletter.reportValidity()) return;
+  const data = new FormData(newsletter);
+  data.set('consent', 'Agreed to receive KLYRAA newsletter emails by selecting Join us.');
+  newsletterButton.disabled = true;
+  newsletterStatus.textContent = 'Subscribing…';
+  try {
+    const response = await fetch(newsletter.action, {
+      method: 'POST',
+      body: data,
+      headers: { Accept: 'application/json' },
+      signal: AbortSignal.timeout(30000),
+    });
+    const result = await response.json();
+    if (!response.ok || result.ok !== true) throw new Error('Subscription not accepted');
+    newsletter.reset();
+    newsletterStatus.textContent = "You're on the list. Welcome to KLYRAA.";
+  } catch {
+    newsletterStatus.textContent = "We couldn't complete your subscription. Please try again.";
+  } finally {
+    newsletterButton.disabled = false;
+  }
+});
