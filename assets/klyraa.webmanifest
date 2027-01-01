@@ -1,0 +1,18 @@
+{
+  "name": "KLYRAA",
+  "short_name": "KLYRAA",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [
+    {
+      "src": "/assets/klyraa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/klyraa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
